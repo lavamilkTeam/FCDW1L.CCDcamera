@@ -1,0 +1,45 @@
+# Local tools, credentials and build products
+/local.mk
+/build/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.o
+*.elf
+*.map
+*.d
+*.vcd
+*.fst
+*.vvp
+
+# STM32CubeIDE and Vivado working directories
+.metadata/
+Debug/
+Release/
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.jou
+vivado*.log
+*.bit
+
+# CAD / EDA autosaves, local state and backups
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+fp-info-cache
+*.FCStd[0-9]*
+*.FCBak
+*.bak
+*.swp
+*.lck
+~$*
+.DS_Store
+Thumbs.db
